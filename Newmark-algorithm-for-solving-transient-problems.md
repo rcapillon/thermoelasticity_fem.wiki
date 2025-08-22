@@ -1,3 +1,3 @@
 For the sake of brevity in the rest of this page, we denote by $\underline{\delta}$ the vector of nodal unknowns, mixing nodal displacements and temperature difference in a known order. The Finite Element matrices are also assumed to follow the same numbering.
 
-We assume the transient study starts at time $t = 0$ and goes on with time step $\Delta t$ for $N$ time steps. Subscript $\underline{\delta}_n$ will denote the time step numbering, with $n \in {1, ..., N}$.
+We assume the transient study starts at time $t = 0$ and goes on with time step $\Delta t$ for $N$ time steps. Subscript $\underline{\delta}_n$ will denote the time step numbering, with $n \in {1, \ldots, N}$.
