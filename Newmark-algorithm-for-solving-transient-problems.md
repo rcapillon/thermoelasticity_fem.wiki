@@ -21,7 +21,7 @@ As per [[this page|Finite Element discretization and Dirichlet boundary conditio
 ```math
 [M] \; \underline{\ddot{\delta}}_{n+1} + [D] \; \underline{\dot{\delta}}_{n+1} + [K] \; \underline{\delta}_{n+1} = \underline{F}
 ```
-## Calculation of acceleration$
+## Calculation of acceleration
 Injecting the updating rules in the governing equation gives us a system of equations where only $\underline{\ddot{u}}_{n+1}$ is unknown, the rest of the terms depending on the previous time steps, where the acceleration, velocity and 'displacement' are known. By reorganizing with terms related to $\underline{\delta}_{n+1}$ on the left-hand side and the rest on the right-hand side, we obtain:
 ```math
 \left([M] + \gamma \; \Delta t \; [D] + \beta \; \Delta t^2 \; [K]\right) \; \underline{\delta}_{n+1} = \underline{F} - [D] \; \left(\underline{\dot{\delta}}_n + (1 - \gamma) \; \Delta t \; \underline{\ddot{\delta}}_n\right) - [K] \; \left(\underline{\delta}_n + \Delta t \; \underline{\dot{\delta}}_n + \Delta t^2 \; \frac{1 - 2\beta}{2} \; \underline{\ddot{\delta}}_n\right)
