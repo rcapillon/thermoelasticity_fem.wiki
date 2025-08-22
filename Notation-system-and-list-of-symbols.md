@@ -8,6 +8,7 @@ All quantities are expressed in the international system of units.
 - A capital letter in square brackets, e.g. $[M]$, denotes a matrix
 - Space and time dependence of functions are omitted for brevity
 - An upper dot (or double dot), e.g. $\dot{f}$ or $\ddot{f}$, denotes first (respectively second) time derivative
+- A 'T' superscript, e.g. $[A]^T$ denotes the transposition operation
 - An asterisk superscript, e.g. $\theta^*$, denotes a test function
 
 ## List of symbols
