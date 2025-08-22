@@ -16,5 +16,5 @@ and
 The coupled equations in classical thermoelasticity consist in the equation of motion and the energy balance equation, but before obtaining the strong (local) form of the equations, we have to introduce a few equations:
 - the kinematic relation relating the linearized strain tensor to the displacement field:
 ```math
-\underline{\underline{\varepsilon}} = \frac{1}{2} \; \left \nabla . \underline{u} + \nabla . \underline{u}^T \right)
+\underline{\underline{\varepsilon}} = \frac{1}{2} \; \left( \nabla . \underline{u} + \nabla . \underline{u}^T \right)
 ```
