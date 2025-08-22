@@ -15,5 +15,5 @@ Given acceleration $\underline{\delta}_{n+1}$ at time step $n+1$, we have the fo
 \underline{\delta}_{n+1} = \underline{\dot{\delta}}_n + (1-\gamma) \; \Delta t \; \underline{\ddot{\delta}}_n + \gamma \; \Delta t \; \underline{\ddot{u}}_{n+1}
 ```
 ```math
-\underline{\delta}_{n+1} = \underline{\delta}_n + \Delta t \; \underline{\dot{u}}_n + \frac{\Delta t^2}{2}\left((1 - 2\beta) \underline{\ddot{u}}_n + 2\beta \underline{\ddot{u}}_{n+1}\right)
+\underline{\delta}_{n+1} = \underline{\delta}_n + \Delta t \; \underline{\dot{u}}_n + \frac{\Delta t^2}{2} \; \left((1 - 2\beta) \; \underline{\ddot{u}}_n + 2\beta \; \underline{\ddot{u}}_{n+1}\right)
 ```
