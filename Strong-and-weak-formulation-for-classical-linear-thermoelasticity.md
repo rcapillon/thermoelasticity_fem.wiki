@@ -1,0 +1,20 @@
+We refer the reader to [this page](https://github.com/rcapillon/thermoelasticity_fem/wiki/Notation-system-and-list-of-symbols) of the wiki to understand the signification of the various symbols.
+
+## Hypotheses
+We assume the material is linear isotropic with respect to mechanical as well as thermal properties. That is to say that:
+```math
+\underline{\underline{\sigma}} = \lambda \; \textrm{tr}(\underline{\underline{\varepsilon}}) \; \underline{\underline{I}} + 2\mu \; \underline{\underline{\varepsilon}}
+```
+```math
+\underline{\underline{k}} = k \; \underline{\underline{I}}
+```
+and
+```math
+\underline{\underline{\beta}} = \beta \; \underline{\underline{I}}
+```
+
+The coupled equations in classical thermoelasticity consist in the equation of motion and the energy balance equation, but before obtaining the strong (local) form of the equations, we have to introduce a few equations:
+- the kinematic relation relating the linearized strain tensor to the displacement field:
+```math
+\underline{\underline{\varepsilon}} = \frac{1}{2} \; \left \nabla . \underline{u} + \nabla . \underline{u}^T \right)
+```
