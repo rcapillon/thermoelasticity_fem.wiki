@@ -9,4 +9,4 @@
 - $\Omega$: 3D domain occupied by the studied solid
 - $\partial\Omega$: external boundary of $\Omega$
 - $\textrm{div}(.)$: divergence operator
-- $\nabla \, . \, (.)$: gradient operator
+- $\nabla . (.)$: gradient operator
