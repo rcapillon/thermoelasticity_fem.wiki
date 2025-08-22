@@ -36,7 +36,7 @@ which yields $\underline{\ddot{\delta}}_{n+1}$ by inverting this system where $[
 ```
 
 ## Algorithm step-by-step:
-1. Initialize $`\ \underline{\delta}_{1}`$ and $`\ \underline{\dot{\delta}}_{1}`$ with known initial vectors, as well as $`\ \underline{\ddot{\delta}}_{n+1}`$ if it is known. Set $`\ n=1`$
+1. Initialize $`\ \underline{\delta}_{1}`$ and $`\ \underline{\dot{\delta}}_{1}`$ with known initial vectors, as well as $`\ \underline{\ddot{\delta}}_{1}`$ if it is known. Set $`\ n=1`$
 2. Calculate $`\ \underline{\ddot{\delta}}_{n+1}`$
 3. Use the updating rules to obtain $`\ \underline{\dot{\delta}}_{n+1}`$ and $`\ \underline{\delta}_{n+1}`$
 4. Set $`\ n \leftarrow n+1`$ and go to step 2 until step $`\ N`$ is performed
