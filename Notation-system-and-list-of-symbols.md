@@ -16,7 +16,7 @@ All quantities are expressed in the international system of units.
 - $\partial\Omega$: external boundary of $\Omega$
 - $\underline{n}$: external normal unit vector to $\partial\Omega$
 - $\textrm{div}(.)$: divergence operator
-- $\nabla . (.)$: gradient operator
+- $\nabla (.)$: gradient operator
 
 - $\underline{u}$: displacement vector
 - $\underline{\underline{\varepsilon}}$: linearized strain tensor
