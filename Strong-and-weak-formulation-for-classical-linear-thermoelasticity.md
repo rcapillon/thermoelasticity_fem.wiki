@@ -18,3 +18,7 @@ The coupled equations in classical thermoelasticity consist in the equation of m
 ```math
 \underline{\underline{\varepsilon}} = \frac{1}{2} \; \left( \underline{\underline{\nabla}} \underline{u} + \underline{\underline{\nabla}} \underline{u}^T \right)
 ```
+- the Cauchy stress tensor is symmetric (balance of momentum equation)
+```math
+\underline{\underline{\sigma}} = \underline{\underline{\sigma}}^T
+```
