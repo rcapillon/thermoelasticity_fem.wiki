@@ -29,3 +29,6 @@ The coupled equations in classical thermoelasticity consist in the equation of m
 \underline{q} = -k \; \underline{\nabla} \theta
 ```
 - the entropy relation
+```math
+\rho \; s = \frac{\rho \; c}{T_0} \; \theta + \beta \; \textrm{tr}(\underline{\underline{\varepsilon}})
+```
