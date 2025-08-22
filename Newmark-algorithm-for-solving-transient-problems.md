@@ -19,4 +19,4 @@ Given acceleration $\underline{\delta}_{n+1}$ at time step $n+1$, we have the fo
 ```
 
 ## Governing equation
-
+As per [[this page|Finite Element discretization and Dirichlet boundary conditions]]
