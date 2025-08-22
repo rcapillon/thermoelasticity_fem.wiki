@@ -10,5 +10,4 @@ Finally, as this algorithm is sometimes called the *Newmark-beta method*, parame
 
 ## Updating rules of the Newmark algorithm
 Given acceleration $\underline{\delta}_{n+1}$ at time step $n+1$, we have the following updating rules for the velocity and 'displacement' (which is a mix of mechanical displacement and temperature differences):
-
 $\underline{\delta}_{n+1} = \underline{\dot{\delta}}_n + (1-\gamma) \; \Delta t \; \underline{\ddot{\delta}}_n + \gamma \; \Delta t \; \underline{\ddot{u}}_{n+1}$
