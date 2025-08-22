@@ -22,10 +22,11 @@ All quantities are expressed in the international system of units.
 - $\underline{\underline{\sigma}}$: Cauchy stress tensor
 - $\underline{f}_v$: body (volume) force vector per unit volume
 - $\theta$: temperature difference with reference temperature $T_0$ (unit: Kelvin or Celsius degrees)
+- $\underline{q}$: heat flux vector
 - $T_0$: reference temperature
 - $\rho$: mass density
-- $\lambda$: first Lame elastic parameter
-- $\mu$: second Lame elastic parameter (shear modulus)
+- $\lambda$: first Lamé elastic parameter
+- $\mu$: second Lamé elastic parameter (shear modulus)
 - $k$: thermal conductivity
 - $c$: specific heat
 - $\alpha$: thermal expansion coefficient
