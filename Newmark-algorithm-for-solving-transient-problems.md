@@ -9,5 +9,8 @@ Also, the global force vector is assumed to already incorporate Dirichlet bounda
 Finally, as this algorithm is sometimes called the *Newmark-beta method*, parametrized by $\gamma$ and $\beta$, we will use both these symbols in the equation, meaning that $\beta$ does not refer to the thermal modulus in this page. Common values for these parameters are $\gamma = \frac{1}{2}$ and $\beta = \frac{1}{4}$, which yields an implicit scheme called the average constant acceleration.
 
 ## Updating rules of the Newmark algorithm
-Given acceleration $\underline{\delta}_{n+1}$ at time step $n+1$, we have the following updating rules for the velocity and 'displacement' (which is a mix of mechanical displacement and temperature differences):\
-$\underline{\delta}_{n+1} = \underline{\dot{\delta}}_n + (1-\gamma) \; \Delta t \; \underline{\ddot{\delta}}_n + \gamma \; \Delta t \; \underline{\ddot{u}}_{n+1}$
+Given acceleration $\underline{\delta}_{n+1}$ at time step $n+1$, we have the following updating rules for the velocity and 'displacement' (which is a mix of mechanical displacement and temperature differences):
+
+```math
+\underline{\delta}_{n+1} = \underline{\dot{\delta}}_n + (1-\gamma) \; \Delta t \; \underline{\ddot{\delta}}_n + \gamma \; \Delta t \; \underline{\ddot{u}}_{n+1}
+```
