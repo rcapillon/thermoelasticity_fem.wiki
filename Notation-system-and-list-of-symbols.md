@@ -18,6 +18,7 @@ All quantities are expressed in the international system of units.
 - $\textrm{div}(.)$: divergence operator
 - $\nabla (.)$: gradient operator
 
+- $s$: entropy per unit mass
 - $\underline{u}$: displacement vector
 - $\underline{\underline{\varepsilon}}$: linearized strain tensor
 - $\underline{\underline{\sigma}}$: Cauchy stress tensor
