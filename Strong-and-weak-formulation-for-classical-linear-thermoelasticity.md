@@ -57,3 +57,13 @@ Here, the standard procedure to obtain the weak form from the strong form is app
 - Scalar product with an appropriate test function
 - Integration over the whole domain $\Omega$
 - Integration by parts on the terms with second-order space derivatives to reduce the derivation order and make Neumann boundary conditions appear
+
+The Neumann boundary condition in the mechanical part is assumed to be non-zero on part $\Gamma_p$ of the domain's boundary. The Neumann boundary condition in the thermal part is assumed to be non-zero on part $\Gamma_q$ of the domain's boundary.
+
+Using this procedure, we obtain the weak form of the coupled governing equations, ready to be discretized:
+```math
+\int_{\Omega} \rho \; \underline{\ddot{u}} . \underline{u}^* \; dV + \int_{\Omega} (\mathbb{C} : \underline{\underline{\varepsilon}}(\underline{u})) : \underline{\underline{\varepsilon}}(\underline{u}^*) \; dV - \int_{\Omega} \beta \; \underline{\nabla} \theta . \underline{u}^* \; dV = \int_{\Omega} \underline{f}_v . \underline{u}^* \; dV + \int_{\Gamma_p} (\underline{\underline{\sigma}} . \underline{n}) . \underline{u}^* \; dS
+```
+```math
+
+```
