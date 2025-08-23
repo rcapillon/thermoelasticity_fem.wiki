@@ -65,5 +65,5 @@ Using this procedure, we obtain the weak form of the coupled governing equations
 \int_{\Omega} \rho \; \underline{\ddot{u}} . \underline{u}^* \; dV + \int_{\Omega} (\mathbb{C} : \underline{\underline{\varepsilon}}(\underline{u})) : \underline{\underline{\varepsilon}}(\underline{u}^*) \; dV - \int_{\Omega} \beta \; \underline{\nabla} \theta . \underline{u}^* \; dV = \int_{\Omega} \underline{f}_v . \underline{u}^* \; dV + \int_{\Gamma_p} (\underline{\underline{\sigma}} . \underline{n}) . \underline{u}^* \; dS
 ```
 ```math
-
+\int_{\Omega} \rho \; c \; \dot{\theta} . \theta^* \; dV + \int_{\Omega} k \; \underline{\nabla} \theta . \underline{\nabla} \theta^* \; dV - \int_{\Omega} \beta \; T_0 \; \textrm{div}(\underline{\dot{u}}) . \theta^* \; dV = \int_{\Omega} R . \theta^* \; dV + \int_{\Gamma_q} (\underline{q} . \underline{n}) . \theta^* \; dS
 ```
