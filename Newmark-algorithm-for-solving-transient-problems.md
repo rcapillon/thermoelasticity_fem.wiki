@@ -32,7 +32,7 @@ For brevity, we rewrite this as:
 ```
 which yields $\underline{\ddot{\delta}}_{n+1}$ by inverting this system where $[K^{\textrm{dyn}}]$ is called the dynamic stiffness matrix and $\underline{F}^{\textrm{dyn}}$ is called the dynamic force vector as such:
 ```math
-\underline{\ddot{\delta}}_{n+1} = [K^{\textrm{dyn}}]^{-1} \; \underline{F}^{\textrm{dyn}}
+\underline{\ddot{\delta}}_{n+1} = [K^{\textrm{dyn}}]^{-1} . \underline{F}^{\textrm{dyn}}
 ```
 
 ## Algorithm step-by-step:
