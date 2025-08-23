@@ -13,7 +13,7 @@ and
 \underline{\underline{\beta}} = \beta \; \underline{\underline{I}}
 ```
 
-The first of these equation stipulates that only 2 parameters are required to describe the materials' elasticity, but also serves as the constitutive equation for the mechanical part.
+The first of these equations stipulates that only 2 parameters are required to describe the materials' elasticity, but also serves as the constitutive equation for the mechanical part.
 
 The coupled equations in classical thermoelasticity consist in the equation of motion and the energy balance equation, but before obtaining the strong (local) form of the equations, we have to introduce a few equations:
 - the kinematic relation relating the linearized strain tensor to the displacement field:
