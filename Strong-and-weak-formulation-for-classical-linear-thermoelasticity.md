@@ -13,7 +13,9 @@ and
 \underline{\underline{\beta}} = \beta \; \underline{\underline{I}}
 ```
 
-The first of these equations stipulates that only 2 parameters are required to describe the materials' elasticity, but also serves as the constitutive equation for the mechanical part.
+The first of these equations stipulates that only 2 parameters are required to describe the materials' elasticity tensor $\mathbb{C}$, but also serves as the constitutive equation for the mechanical part.
+
+## Strong form of the coupled governing equations
 
 The coupled equations in classical thermoelasticity consist in the equation of motion and the energy balance equation, but before obtaining the strong (local) form of the equations, we have to introduce a few equations:
 - the kinematic relation relating the linearized strain tensor to the displacement field:
@@ -32,3 +34,26 @@ The coupled equations in classical thermoelasticity consist in the equation of m
 ```math
 \rho \; s = \frac{\rho \; c}{T_0} \; \theta + \beta \; \textrm{tr}(\underline{\underline{\varepsilon}})
 ```
+
+Now, the equation of motion is written
+```math
+\rho \; \underline{\ddot{u}} = \underline{f}_v + \underline{\textrm{div}}(\underline{\underline{\sigma}}) + \beta \; \underline{\nabla} \theta
+```
+and, using the entropy relation, the energy balance equation is written
+```math
+\rho \; c \; \dot{\theta} - \beta \; T_0 \; \textrm{div}(\underline{\dot{u}}) = R - \textrm{div}(\underline{q})
+```
+
+Injecting the constitutive equations in those governing equation, we obtain the final version of the strong formulation:
+```math
+\rho \; \underline{\ddot{u}} - \beta \; \underline{\nabla} \theta = \underline{f}_v + \underline{\textrm{div}}(\mathbb{C} : \underline{\underline{\varepsilon}})
+```
+```math
+\rho \; c \; \dot{\theta} - \beta \; T_0 \; \textrm{div}(\underline{\dot{u}}) = R + k \; \Delta \theta
+```
+
+## Weak form of the coupled governing equations
+Here, the standard procedure to obtain the weak form from the strong form is applied:
+- Scalar product with an appropriate test function
+- Integration over the whole domain $\Omega$
+- Integration by parts on the terms with second-order space derivatives to reduce the derivation order and make Neumann boundary conditions appear
