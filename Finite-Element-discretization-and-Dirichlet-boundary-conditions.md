@@ -7,7 +7,7 @@ Since it is more convenient to write, in this page, the global vector of unknown
 ```
 assuming the degrees of freedom have been organized with the displacement DOFs first and then the temperature DOFs.
 
-The discretized system of equations is as follows:
+The discretized system of equations for the dynamical problem is as follows:
 ```math
 \begin{bmatrix} [M^{uu}] & [0] \\ [0] & [0] \end{bmatrix} \; \begin{bmatrix} \underline{\ddot{U}} \\ \underline{\ddot{\theta}} \end{bmatrix} + \begin{bmatrix} [D^{uu}] & [0] \\ [D^{\theta u}] & [D^{\theta \theta}] \end{bmatrix} \; \begin{bmatrix} \underline{\dot{U}} \\ \underline{\dot{\theta}} \end{bmatrix} + \begin{bmatrix} [K^{uu}] & [K^{u \theta}] \\ [0] & [K^{\theta \theta}] \end{bmatrix} \; \begin{bmatrix} \underline{U} \\ \underline{\theta} \end{bmatrix} = \begin{bmatrix} \underline{F}^u \\ \underline{F}^{\theta} \end{bmatrix}
 ```
