@@ -17,7 +17,7 @@ All quantities are expressed in the international system of units.
 - $\underline{n}$: external normal unit vector to $\partial\Omega$
 - $\textrm{div}(.)$: divergence operator
 - $\nabla (.)$: gradient operator
-
+- $\Delta (.)$: Laplacian operator
 - $s$: entropy per unit mass
 - $\underline{u}$: displacement vector
 - $\underline{\underline{\varepsilon}}$: linearized strain tensor
