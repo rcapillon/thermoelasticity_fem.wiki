@@ -2,13 +2,13 @@
 In this section, we will adopt a few notations for simplicity. First, the global vector of inknown degrees of freedom will be written
 Since it is more convenient to write, in this page, the global vector of unknown degrees of freedom will be written
 ```math
-\begin{bmatrix} \underline{U}^{\textrm{f}} \\ \underline{\theta}^{\textrm{f}} \\ \underline{U}^{\textrm{d}} \\ \underline{\theta}^{\textrm{d}}  \end{bmatrix}
+\begin{bmatrix} \underline{U}^{f} \\ \underline{\theta}^{f} \\ \underline{U}^{d} \\ \underline{\theta}^{d}  \end{bmatrix} = \begin{bmatrix} \underline{\delta}^{f} \\ \underline{\delta}^{d} \end{bmatrix}
 ```
 assuming the degrees of freedom have been organized with the free, unconstrained DOFs (superscript $`\ f`$) of the displacement and temperature given first and then the DOFs constrained by Dirichlet conditions second (superscript $`\ d`$).
 
 The test function is assumed to follow a similar ordering, denoted
 ```math
-\begin{bmatrix} \underline{U}^{*\textrm{f}} \\ \underline{\theta}^{*\textrm{f}} \\ \underline{U}^{*\textrm{d}} \\ \underline{\theta}^{*\textrm{d}}  \end{bmatrix}
+\begin{bmatrix} \underline{U}^{*\textrm{f}} \\ \underline{\theta}^{*\textrm{f}} \\ \underline{U}^{*\textrm{d}} \\ \underline{\theta}^{*\textrm{d}}  \end{bmatrix} = \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{\delta}^{*d} \end{bmatrix}
 ```
 
 We denote by $`\ \left< \cdot \; , \; \cdot \right>`$ the scalar product of two vectors.
