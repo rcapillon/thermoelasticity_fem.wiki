@@ -1,4 +1,24 @@
-## Discretized coupled governing equations
+## Getting rid of the test function
+In this section, we will adopt a few notations for simplicity. First, the global vector of inknown degrees of freedom will be written
+Since it is more convenient to write, in this page, the global vector of unknown degrees of freedom will be written
+```math
+\begin{bmatrix} \underline{U}^{\textrm{f}} \\ \underline{\theta}^{\textrm{f}} \\ \underline{U}^{\textrm{d}} \\ \underline{\theta}^{\textrm{d}}  \end{bmatrix}
+```
+assuming the degrees of freedom have been organized with the free, unconstrained DOFs (superscript $`\ f`$) of the displacement and temperature given first and then the DOFs constrained by Dirichlet conditions second (superscript $`\ d`$).
+
+The test function is assumed to follow a similar ordering, denoted
+```math
+\begin{bmatrix} \underline{U}^{*\textrm{f}} \\ \underline{\theta}^{*\textrm{f}} \\ \underline{U}^{*\textrm{d}} \\ \underline{\theta}^{*\textrm{d}}  \end{bmatrix}
+```
+
+We denote by $`\ \left< \cdot \; , \; \cdot \right>`$ the scalar product of two vectors.
+
+The discretized weak form gives the following equation:
+```math
+
+```
+
+## Solvable coupled governing equations
 For now, we assume the reader knows how to discretize the weak form of the equation, get rid of the global test function, obtain the element matrices and then the global finite element matrices. A more detailed description might be added later.
 
 Since it is more convenient to write, in this page, the global vector of unknown degrees of freedom will be written
