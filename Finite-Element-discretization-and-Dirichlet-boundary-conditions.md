@@ -1,5 +1,5 @@
 ## Discretized coupled governing equations
-For now, we assume the reader knows how to discretize the weak form of the equation, to obtain the element matrices and then the global finite element matrices. A more detailed description might be added later.
+For now, we assume the reader knows how to discretize the weak form of the equation, get rid of the global test function, obtain the element matrices and then the global finite element matrices. A more detailed description might be added later.
 
 Since it is more convenient to write, in this page, the global vector of unknown degrees of freedom will be written
 ```math
