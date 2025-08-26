@@ -11,12 +11,15 @@ The test function is assumed to follow a similar ordering, denoted
 \begin{bmatrix} \underline{U}^{*\textrm{f}} \\ \underline{\theta}^{*\textrm{f}} \\ \underline{U}^{*\textrm{d}} \\ \underline{\theta}^{*\textrm{d}}  \end{bmatrix} = \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{\delta}^{*d} \end{bmatrix}
 ```
 
+The global force vector follows the same arrangement. The global finite element matrices this adopt a block decomposition according to these two groups of DOFs as well.
+
 We denote by $`\ \left< \cdot \; , \; \cdot \right>`$ the scalar product of two vectors.
 
 The discretized weak form gives the following equation:
 ```math
-
+\left< [M] \; \begin{bmatrix} \underline{\delta}^{f} \\ \underline{\delta}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{\delta}^{*d} \end{bmatrix} \right>
 ```
+with $`\ [M]` \; , \; [D] \; , \; [K]$ the global mass, damping 
 
 ## Solvable coupled governing equations
 For now, we assume the reader knows how to discretize the weak form of the equation, get rid of the global test function, obtain the element matrices and then the global finite element matrices. A more detailed description might be added later.
