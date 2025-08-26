@@ -11,15 +11,20 @@ The test function is assumed to follow a similar ordering, denoted
 \begin{bmatrix} \underline{U}^{*\textrm{f}} \\ \underline{\theta}^{*\textrm{f}} \\ \underline{U}^{*\textrm{d}} \\ \underline{\theta}^{*\textrm{d}}  \end{bmatrix} = \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{\delta}^{*d} \end{bmatrix}
 ```
 
-The global force vector follows the same arrangement. The global finite element matrices this adopt a block decomposition according to these two groups of DOFs as well.
+The global force vector $`\ \underline{F}`$ follows the same arrangement. The global finite element matrices this adopt a block decomposition according to these two groups of DOFs as well.
 
 We denote by $`\ \left< \cdot \; , \; \cdot \right>`$ the scalar product of two vectors.
 
 The discretized weak form gives the following equation:
 ```math
-\left< [M] \; \begin{bmatrix} \underline{\delta}^{f} \\ \underline{\delta}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{\delta}^{*d} \end{bmatrix} \right>
+\left< [M] \; \begin{bmatrix} \underline{\ddot{\delta}}^{f} \\ \underline{\ddot{\delta}}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{\delta}^{*d} \end{bmatrix} \right> + \left< [D] \; \begin{bmatrix} \underline{\dot{\delta}}^{f} \\ \underline{\dot{\delta}}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{\delta}^{*d} \end{bmatrix} \right> + \left< [K] \; \begin{bmatrix} \underline{\delta}^{f} \\ \underline{\delta}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{\delta}^{*d} \end{bmatrix} \right> = \left< \begin{bmatrix} \underline{F}^{f} \\ \underline{F}^{d} \end{bmatrix} \; , \; \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{\delta}^{*d} \end{bmatrix} \right>
 ```
-with $`\ [M]` \; , \; [D] \; , \; [K]$ the global mass, damping 
+with $`\ [M] \; , \; [D] \; , \; [K]`$ the global mass, damping and stiffness matrices.
+
+Since by definition of the chosen test function, it is null for degrees of freedom belonging to parts of the boundary where a Dirichlet condition is applied, the test function has a zero value for all these constrained DOFs, giving us:
+```math
+\left< [M] \; \begin{bmatrix} \underline{\ddot{\delta}}^{f} \\ \underline{\ddot{\delta}}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{0} \end{bmatrix} \right> + \left< [D] \; \begin{bmatrix} \underline{\dot{\delta}}^{f} \\ \underline{\dot{\delta}}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{0} \end{bmatrix} \right> + \left< [K] \; \begin{bmatrix} \underline{\delta}^{f} \\ \underline{\delta}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{0} \end{bmatrix} \right> = \left< \begin{bmatrix} \underline{F}^{f} \\ \underline{F}^{d} \end{bmatrix} \; , \; \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{0} \end{bmatrix} \right>
+```
 
 ## Solvable coupled governing equations
 For now, we assume the reader knows how to discretize the weak form of the equation, get rid of the global test function, obtain the element matrices and then the global finite element matrices. A more detailed description might be added later.
