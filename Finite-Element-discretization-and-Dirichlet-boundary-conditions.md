@@ -62,3 +62,9 @@ where the right-hand side vector
 \begin{bmatrix} \underline{F}^u \\ \underline{F}^{\theta} \end{bmatrix}
 ```
 denotes 'forces' stemming from the mechanical volume force, the thermal heat source as well as Neumann and Dirichlet boundary conditions.
+
+All matrix blocks have an expression at the element level (which for now, we assume the reader knows how to get), except $`\ [D^{uu}]`$ which is an added Rayleigh structural damping term whose expression is
+```math
+[D^{uu}] = \alpha_M \; [M^{uu}] + \alpha_K \; [K^{uu}]
+```
+where $`\ \alpha_M`$ and $`\ \alpha_K`$ are damping ratios to be determined.
