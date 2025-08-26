@@ -26,6 +26,12 @@ Since by definition of the chosen test function, it is null for degrees of freed
 \left< [M] \; \begin{bmatrix} \underline{\ddot{\delta}}^{f} \\ \underline{\ddot{\delta}}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{0} \end{bmatrix} \right> + \left< [D] \; \begin{bmatrix} \underline{\dot{\delta}}^{f} \\ \underline{\dot{\delta}}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{0} \end{bmatrix} \right> + \left< [K] \; \begin{bmatrix} \underline{\delta}^{f} \\ \underline{\delta}^{d} \end{bmatrix} \; , \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{0} \end{bmatrix} \right> = \left< \begin{bmatrix} \underline{F}^{f} \\ \underline{F}^{d} \end{bmatrix} \; , \; \begin{bmatrix} \underline{\delta}^{*f} \\ \underline{0} \end{bmatrix} \right>
 ```
 
+We can develop these scalar products, remove the zero-valued terms stemming from the test function on the constrained DOFs, and use the fact that the equation holds for every test function (as long as it is zero-valued on the constrained part of the boundary) to get the following general discretized system with a particular block decomposition for the matrices:$
+```math
+\begin{bmatrix} [M^{ff}] & [M^{f d_u}] & [M^{f d_\theta}] \end{bmatrix} \begin{bmatrix} \underline{\ddot{U}}^{f} \\ \underline{\ddot{\theta}}^{f} \\ \underline{\ddot{U}}^{d} \\ \underline{\ddot{\theta}}^{d}  \end{bmatrix} + \begin{bmatrix} [D^{ff}] & [D^{f d_u}] & [D^{f d_\theta}] \end{bmatrix} \begin{bmatrix} \underline{\dot{U}}^{f} \\ \underline{\dot{\theta}}^{f} \\ \underline{\dot{U}}^{d} \\ \underline{\dot{\theta}}^{d}  \end{bmatrix} + \begin{bmatrix} [K^{ff}] & [K^{f d_u}] & [K^{f d_\theta}] \end{bmatrix} \begin{bmatrix} \underline{U}^{f} \\ \underline{\theta}^{f} \\ \underline{U}^{d} \\ \underline{\theta}^{d}  \end{bmatrix} = \begin{bmatrix} \underline{F}^{f} \end{bmatrix}
+```
+where, in the matrices, superscript $`\ f`$ relates to unconstrained, free DOFs, and where $`\ d_{u}`$ and $`\ d_{\theta}`$ superscripts relate to DOFs where displacement and temperature Dirichlet conditions are applied respectively.
+
 ## Solvable coupled governing equations
 For now, we assume the reader knows how to discretize the weak form of the equation, get rid of the global test function, obtain the element matrices and then the global finite element matrices. A more detailed description might be added later.
 
