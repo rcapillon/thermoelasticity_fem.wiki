@@ -32,7 +32,7 @@ We can develop these scalar products, remove the zero-valued terms stemming from
 ```
 where, in the matrices, superscript $`\ f`$ relates to unconstrained, free DOFs, and where $`\ d_{u}`$ and $`\ d_{\theta}`$ superscripts relate to DOFs where displacement and temperature Dirichlet conditions are applied respectively.
 
-Vectors $`\ [\underline{U}^d]$ and $`\ [\underline{\theta}^d]`$ are assumed known and constant, thus zero-ing their time derivatives. We can develop their matrix products and put them on the right-hand side, yielding:
+Vectors $`\ [\underline{U}^d]`$ and $`\ [\underline{\theta}^d]`$ are assumed known and constant, thus zero-ing their time derivatives. We can develop their matrix products and put them on the right-hand side, yielding:
 ```math
 [M^{ff}] \underline{\ddot{\delta}}^f + [D^{ff}] \underline{\dot{\delta}}^f + [K^{ff}] \underline{\delta}^f = \underline{F}^{f} - [K^{f d_u}] \underline{U}^d - [K^{f d_\theta}] \underline{\theta}^d 
 ```
