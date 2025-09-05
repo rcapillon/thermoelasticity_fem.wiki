@@ -58,7 +58,7 @@ Here, the standard procedure to obtain the weak form from the strong form is app
 - Integration over the whole domain $\Omega$
 - Integration by parts on the terms with second-order space derivatives to reduce the derivation order and make Neumann boundary conditions appear
 
-The Neumann boundary condition in the mechanical part is assumed to be non-zero on part $\Gamma_p$ of the domain's boundary. The Neumann boundary condition in the thermal part is assumed to be non-zero on part $\Gamma_q$ of the domain's boundary.
+The Neumann boundary condition in the mechanical part is assumed to be defined for part $\Gamma_p$ of the domain's boundary. The Neumann boundary condition in the thermal part is assumed to be defined for part $\Gamma_q$ of the domain's boundary.
 
 Using this procedure, we obtain the weak form of the coupled governing equations, ready to be discretized:
 ```math
